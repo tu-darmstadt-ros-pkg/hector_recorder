@@ -15,6 +15,7 @@ qt_add_qml_module(rqml_recorder_plugin
   URI RQml.Recorder
   VERSION 1.0
   RESOURCE_PREFIX /qt/qml
+  PLUGIN_TARGET rqml_recorder_plugin
   SOURCES
     src/preset_store.hpp
     src/preset_store.cpp
